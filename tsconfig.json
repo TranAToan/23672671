@@ -1,7 +1,10 @@
 {
-  "extends": "expo/tsconfig.base",
+  "extends": "@react-native/typescript-config",
   "compilerOptions": {
     "strict": true,
+    "jsx": "react-native",
+    "skipLibCheck": true,
+    "lib": ["esnext"],
     "ignoreDeprecations": "6.0",
     "types": ["jest"],
     "baseUrl": ".",

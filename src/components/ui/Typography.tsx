@@ -1,30 +1,26 @@
 import React from 'react';
-import { Text, TextStyle, StyleSheet } from 'react-native';
-import { COLORS } from '../../constants/theme';
+import { Text, TextProps, StyleSheet } from 'react-native';
+import { COLORS, FONTS } from '../../constants/theme';
 
-interface TypographyProps {
-  children: React.ReactNode;
+interface TypographyProps extends TextProps {
   variant?: 'h1' | 'h2' | 'body' | 'caption';
   color?: string;
-  style?: TextStyle;
 }
 
 export const Typography: React.FC<TypographyProps> = ({
-  children,
   variant = 'body',
   color = COLORS.text,
   style,
+  ...props
 }) => {
   return (
-    <Text style={[styles[variant], { color }, style]}>
-      {children}
-    </Text>
+    <Text {...props} style={[styles[variant], { color }, style]} />
   );
 };
 
 const styles = StyleSheet.create({
-  h1: { fontSize: 22, fontWeight: 'bold' },
-  h2: { fontSize: 18, fontWeight: '600' },
-  body: { fontSize: 14, fontWeight: 'normal' },
-  caption: { fontSize: 12, color: COLORS.textLight },
+  h1: FONTS.h1,
+  h2: FONTS.h2,
+  body: FONTS.body,
+  caption: FONTS.caption,
 });

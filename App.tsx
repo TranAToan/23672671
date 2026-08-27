@@ -1,18 +1,15 @@
+// TH1 | 23672671 | TRAN A TOAN | #STAMP
+
 import React from 'react';
-import { SafeAreaView, StyleSheet } from 'react-native';
-import HomeScreen from './src/screens/HomeScreen';
+import { StatusBar } from 'react-native';
+import { ThemeProvider } from './src/contexts/ThemeContext';
+import HomeScreen from '@screens/HomeScreen';
 
 export default function App() {
   return (
-    <SafeAreaView style={styles.container}>
+    <ThemeProvider>
+      <StatusBar barStyle="default" />
       <HomeScreen />
-    </SafeAreaView>
+    </ThemeProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-  },
-});
