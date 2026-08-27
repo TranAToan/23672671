@@ -5,8 +5,7 @@ import {
 import { fetchProducts, Product } from '../services/productApi';
 import { useTheme } from '../contexts/ThemeContext';
 import { useCountdown } from '../hooks/useCountdown';
-import { STUDENT, VARIANT, examStamp } from '../constants/student';
-import { BANNER_URL, CATEGORIES } from '../constants/data';
+import { BANNER_URL, CATEGORIES, STUDENT, VARIANT, examStamp } from '../constants/student';
 import { ShopButton } from '../components/ui/ShopButton';
 import { ShopInput } from '../components/ui/ShopInput';
 import { Typography } from '../components/ui/Typography';
