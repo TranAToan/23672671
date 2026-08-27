@@ -1,6 +1,6 @@
 import React from 'react';
 import { TextInput, StyleSheet, TextInputProps } from 'react-native';
-import { COLORS } from '../constants/theme';
+import { COLORS } from '../../constants/theme';
 
 export const ShopInput: React.FC<TextInputProps> = (props) => {
   return (

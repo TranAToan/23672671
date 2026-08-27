@@ -1,4 +1,4 @@
-import { PRICE_MULTIPLIER } from '@constants/student';
+import { PRICE_MULTIPLIER } from '../constants/student';
 
 export interface Product {
   id: string;

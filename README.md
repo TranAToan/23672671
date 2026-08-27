@@ -10,4 +10,4 @@ TRAN A TOAN - 23672671 - https://github.com/TranAToan/23672671.git - STAMP
 - **Watermark:** Bottom (LAST_DIGIT % 2 === 1)
 - **Theme Control:** Pressable Button (LAST_DIGIT % 3 !== 0)
 - **Modal Animation:** Fade (LAST_DIGIT < 5)
-- **Filter Chips Order:** Reversed (LAST_DIGIT % 2 === 1)
+- **Filter Chips Order:** Reversed (LAST_DIGIT % 2 === 1)git config --global user.email "hocbaawn@gmail.com"

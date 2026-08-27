@@ -1,5 +1,6 @@
 export const COLORS = {
   primary: '#006666',   // Màu Teal chính
+  secondary: '#2E7D32',
   background: '#F5F5F5',
   surface: '#FFFFFF',
   text: '#1A1A1A',

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Pressable, Text, StyleSheet, ViewStyle } from 'react-native';
-import { COLORS } from '../constants/theme';
+import { COLORS } from '../../constants/theme';
 
 interface ShopButtonProps {
   title: string;

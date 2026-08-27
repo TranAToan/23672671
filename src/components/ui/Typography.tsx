@@ -1,6 +1,6 @@
 import React from 'react';
 import { Text, TextStyle, StyleSheet } from 'react-native';
-import { COLORS } from '../constants/theme';
+import { COLORS } from '../../constants/theme';
 
 interface TypographyProps {
   children: React.ReactNode;
